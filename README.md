@@ -8,7 +8,7 @@ With **15+ years of experience**, I work on web applications, database-driven sy
 
 📍 Varanasi, Uttar Pradesh, India  
 📧 **Email:** jeeoindia@gmail.com  
-🌐 **Portfolio:** https://jeeondia.github.io/VikrantPortfolio/  
+🌐 **Portfolio:** https://jeeoindia.github.io/VikrantPortfolio/  
 🌍 **Live Project:** https://damaru.online
 
 ---
@@ -64,7 +64,7 @@ A digital platform concept for managing tiffin orders, customers, payments and d
 
 My professional portfolio showcasing my technical skills, projects and development services.
 
-🌐 https://jeeondia.github.io/VikrantPortfolio/
+🌐 https://jeeoindia.github.io/VikrantPortfolio/
 
 ---
 
