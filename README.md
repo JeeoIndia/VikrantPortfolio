@@ -8,7 +8,7 @@ A responsive dark + orange developer portfolio built with HTML, CSS and JavaScri
 3. Optional: use the VS Code Live Server extension.
 
 ## Before publishing
-- Replace `YOUR_EMAIL@example.com` in `index.html` with your real professional email.
+- Replace `https://jeeondia.github.io/VikrantPortfolio/` in `index.html` with your real professional email.
 - Add your GitHub and LinkedIn profile links.
 - Add only genuine project screenshots and accurate descriptions.
 - The portfolio currently lists 15+ years of experience and links the Damaru project to https://damaru.online; verify these details before publishing.
