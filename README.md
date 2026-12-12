@@ -1,22 +1,97 @@
-# Vikrant Portfolio Starter
+# 👋 Hi, I'm Vikrant
 
-A responsive dark + orange developer portfolio built with HTML, CSS and JavaScript.
+### Full Stack Developer | ASP.NET | C# | SQL Server | AI Solutions
 
-## Run locally
-1. Extract this folder.
-2. Open `index.html` in a browser, or open the folder in Visual Studio Code.
-3. Optional: use the VS Code Live Server extension.
+**Building practical digital solutions that solve real-world problems.**
 
-## Before publishing
-- Replace `https://jeeondia.github.io/VikrantPortfolio/` in `index.html` with your real professional email.
-- Add your GitHub and LinkedIn profile links.
-- Add only genuine project screenshots and accurate descriptions.
-- The portfolio currently lists 15+ years of experience and links the Damaru project to https://damaru.online; verify these details before publishing.
-- Review every service and price before sharing it with clients.
+With **15+ years of experience**, I work on web applications, database-driven systems, educational technology and AI-powered solutions.
 
-## Publish
-You can publish this static site using GitHub Pages:
-1. Push the project files to a public GitHub repository.
-2. Open repository Settings -> Pages.
-3. Select the `main` branch and `/ (root)` folder.
-4. Save and wait for GitHub Pages to publish the site.
+📍 Varanasi, Uttar Pradesh, India  
+📧 **Email:** jeeoindia@gmail.com  
+🌐 **Portfolio:** https://jeeondia.github.io/VikrantPortfolio/  
+🌍 **Live Project:** https://damaru.online
+
+---
+
+## 🚀 About Me
+
+I am a Full Stack Developer passionate about building useful, reliable and scalable digital solutions.
+
+My areas of interest include:
+
+- Custom Web Application Development
+- School Management and Educational Technology
+- Online Examination Systems
+- Database Design and Development
+- REST API Development
+- AI Integration and Automation
+- Business Websites and Progressive Web Apps (PWA)
+
+I enjoy transforming ideas into working software products.
+
+---
+
+## 💻 Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Backend | ASP.NET Core, ASP.NET WebForms, C# |
+| Database | Microsoft SQL Server |
+| Frontend | HTML5, CSS3, JavaScript |
+| Programming | Python |
+| AI | Generative AI, AI APIs, AI Integration |
+| Tools | Visual Studio 2022, VS Code, Git, GitHub |
+
+---
+
+## 🌟 Featured Projects
+
+### 1. Damaru – EduLearn Platform
+
+🌐 https://damaru.online
+
+An educational technology platform focused on digital learning resources and educational solutions.
+
+**Technology:** ASP.NET, C#, SQL Server, HTML, CSS, JavaScript.
+
+### 2. Tiffin Wala – Digital Tiffin Service
+
+A digital platform concept for managing tiffin orders, customers, payments and daily operations.
+
+**Technology:** ASP.NET Core, C#, SQL Server, PWA.
+
+### 3. Vikrant Developer Portfolio
+
+My professional portfolio showcasing my technical skills, projects and development services.
+
+🌐 https://jeeondia.github.io/VikrantPortfolio/
+
+---
+
+## 🛠️ Services I Offer
+
+- Business and School Website Development
+- ASP.NET Core Application Development
+- ASP.NET WebForms Maintenance
+- C# Bug Fixing and Feature Development
+- SQL Server Database Solutions
+- Online Examination System Development
+- AI Integration and Automation
+
+---
+
+## 🤝 Let's Work Together
+
+Have an idea, project or technical challenge?
+
+I would be happy to discuss how I can help you build a practical solution.
+
+📧 **Email:** jeeoindia@gmail.com
+
+🌐 **Portfolio:** https://jeeondia.github.io/VikrantPortfolio/
+
+---
+
+⭐ *Turning ideas into useful digital products.*
+
+**— Vikrant | Full Stack Developer & AI Solutions Developer**
