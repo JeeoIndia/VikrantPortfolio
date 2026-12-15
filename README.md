@@ -1,82 +1,108 @@
-# 👋 Hi, I'm Vikrant
 
-### Full Stack Developer | ASP.NET | C# | SQL Server | AI Solutions
+# 👋 Hi, I'm Vikrant Kumar
+
+### Full Stack Developer | ASP.NET Core | C# | SQL Server | Python | Generative AI
 
 **Building practical digital solutions that solve real-world problems.**
 
-With **15+ years of experience**, I work on web applications, database-driven systems, educational technology and AI-powered solutions.
+With **15+ years of experience**, I specialize in developing scalable web applications, database-driven systems, educational technology platforms and AI-powered solutions.
 
 📍 Varanasi, Uttar Pradesh, India  
-📧 **Email:** jeeoindia@gmail.com  
-🌐 **Portfolio:** https://jeeoindia.github.io/VikrantPortfolio/  
-🌍 **Live Project:** https://damaru.online
+📧 jeeoindia@gmail.com  
+🌐 [Portfolio](https://jeeoindia.github.io/VikrantPortfolio/)  
+🚀 [Damaru – EduLearn Platform](https://damaru.online)
 
 ---
 
 ## 🚀 About Me
 
-I am a Full Stack Developer passionate about building useful, reliable and scalable digital solutions.
+I am a Full Stack Developer passionate about transforming ideas into useful software products.
 
-My areas of interest include:
+My expertise includes:
 
-- Custom Web Application Development
-- School Management and Educational Technology
-- Online Examination Systems
-- Database Design and Development
+- Full Stack Web Application Development
+- ASP.NET Core & ASP.NET WebForms
+- C# and .NET Development
+- Microsoft SQL Server
 - REST API Development
-- AI Integration and Automation
-- Business Websites and Progressive Web Apps (PWA)
-
-I enjoy transforming ideas into working software products.
+- Python Programming
+- Generative AI & AI Integration
+- School Management Systems
+- Online Examination Platforms
+- Business Automation and PWA Development
 
 ---
 
 ## 💻 Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Backend | ASP.NET Core, ASP.NET WebForms, C# |
-| Database | Microsoft SQL Server |
-| Frontend | HTML5, CSS3, JavaScript |
-| Programming | Python |
-| AI | Generative AI, AI APIs, AI Integration |
-| Tools | Visual Studio 2022, VS Code, Git, GitHub |
+### Backend Development
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+### Database
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+### Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### AI & Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+### Development Tools
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 ## 🌟 Featured Projects
 
 ### 1. Damaru – EduLearn Platform
-
 🌐 https://damaru.online
 
 An educational technology platform focused on digital learning resources and educational solutions.
 
-**Technology:** ASP.NET, C#, SQL Server, HTML, CSS, JavaScript.
+**Technologies:** ASP.NET, C#, SQL Server, HTML, CSS, JavaScript.
 
 ### 2. Tiffin Wala – Digital Tiffin Service
 
-A digital platform concept for managing tiffin orders, customers, payments and daily operations.
+A digital platform for managing tiffin orders, customers, payments and daily business operations.
 
-**Technology:** ASP.NET Core, C#, SQL Server, PWA.
+**Technologies:** ASP.NET Core, C#, SQL Server, PWA.
 
 ### 3. Vikrant Developer Portfolio
+🌐 https://jeeoindia.github.io/VikrantPortfolio/
 
 My professional portfolio showcasing my technical skills, projects and development services.
 
-🌐 https://jeeoindia.github.io/VikrantPortfolio/
+**Technologies:** HTML, CSS, JavaScript.
 
 ---
 
 ## 🛠️ Services I Offer
 
-- Business and School Website Development
+- Custom Business Website Development
+- School Website & Management Solutions
 - ASP.NET Core Application Development
 - ASP.NET WebForms Maintenance
 - C# Bug Fixing and Feature Development
-- SQL Server Database Solutions
+- SQL Server Database Design
 - Online Examination System Development
+- REST API Development
 - AI Integration and Automation
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JeeoIndia&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JeeoIndia&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -84,14 +110,19 @@ My professional portfolio showcasing my technical skills, projects and developme
 
 Have an idea, project or technical challenge?
 
-I would be happy to discuss how I can help you build a practical solution.
+I am open to:
+
+- Remote Job Opportunities
+- Freelance Development Projects
+- Technical Collaborations
+- AI and Educational Technology Projects
 
 📧 **Email:** jeeoindia@gmail.com
 
-🌐 **Portfolio:** https://jeeondia.github.io/VikrantPortfolio/
+🌐 **Portfolio:** https://jeeoindia.github.io/VikrantPortfolio/
 
 ---
 
 ⭐ *Turning ideas into useful digital products.*
 
-**— Vikrant | Full Stack Developer & AI Solutions Developer**
+**Vikrant Kumar | Full Stack Developer & AI Solutions Developer**
