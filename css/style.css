@@ -4,21 +4,34 @@
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:70px}.hero-visual{height:360px;margin-top:25px}.hero h1{font-size:68px}.section-grid{grid-template-columns:1fr;gap:20px}.skill-grid{grid-template-columns:repeat(2,1fr)}.section-heading{display:block}.section-heading p{margin-top:12px}.project-grid{grid-template-columns:1fr}.project-art{height:230px}}
 @media(max-width:560px){.container{width:min(100% - 32px,1120px)}.nav{height:66px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;background:#11151d;padding:20px 24px;flex-direction:column;align-items:stretch;gap:18px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-cta{text-align:center}.hero{min-height:auto;padding-top:55px;padding-bottom:85px}.hero h1{font-size:57px;letter-spacing:-3px}.hero-text{font-size:14px}.hero-meta{flex-wrap:wrap;margin-top:30px}.hero-visual{height:300px}.orbit-one{width:300px;height:220px}.orbit-two{width:350px;height:260px}.code-card pre{font-size:10px;padding:15px}.tag-top{right:-2px;top:35px}.tag-bottom{bottom:35px}.section{padding-top:75px;padding-bottom:75px}.section h2,.section-heading h2{font-size:36px}.skill-grid{grid-template-columns:1fr 1fr;gap:9px}.skill-card{padding:15px;min-height:175px}.skill-card p{font-size:11px}.project-art{height:210px}.contact-section{padding:80px 0}.footer{padding:20px 0;flex-wrap:wrap}.footer span{order:3;width:100%}}
 
-.github-button {
+
+/* Contact Section - Consistent Button Sizes */
+.contact-inner .button,
+.contact-inner .github-button {
+    min-height: 52px;
+    padding: 0 24px;
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 10px;
-    padding: 16px 24px;
-    border: 1px solid #444;
-    border-radius: 8px;
-    color: #fff;
-    text-decoration: none;
-    font-weight: 600;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+    box-sizing: border-box;
+    border-radius: 7px;
+}
+
+/* GitHub Button */
+.contact-inner .github-button {
+    border: 1px solid #424957;
+    color: var(--text);
     transition: all .3s ease;
 }
 
-.github-button:hover {
+.contact-inner .github-button:hover {
     background: #fff;
     color: #111;
-    transform: translateY(-3px);
+    border-color: #fff;
+    transform: translateY(-2px);
 }
+
