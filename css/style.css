@@ -34,3 +34,33 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 @media(max-width:520px){.wrap{width:calc(100% - 36px)}.hero{padding-top:48px}.eyebrow{font-size:9px;letter-spacing:1.5px}.hello{margin-top:20px}.hero h1{font-size:clamp(49px,12vw,64px);letter-spacing:-2.8px}.lead{font-size:14px;line-height:1.8}.actions{gap:9px}.btn{min-height:48px;padding:0 15px;font-size:11px}.meta{font-size:8px;letter-spacing:.7px;line-height:2.2}.hero-art{height:300px}.code pre{font-size:9px;line-height:1.9;padding:14px 17px}.code-head,.code-foot{font-size:9px;padding:10px 13px}.float{font-size:9px;padding:7px 9px}.f1{right:0;top:15px}.f2{left:0;bottom:15px}.section{padding:68px 0}.two h2,.section-head h2{font-size:clamp(32px,8vw,39px)}.big{font-size:17px}.stats{gap:18px;padding:20px 0}.stats b{font-size:25px}.skills,.projects{grid-template-columns:1fr;gap:12px}.skills article{min-height:0;padding:20px}.skills article small{padding-top:12px}.art{height:205px}.project-body{padding:18px}.project h3{font-size:18px}.project p{font-size:12px;line-height:1.75}.github{padding:18px}.metrics{margin:20px 0;padding:17px 0}.metrics b{font-size:22px}.repo-list{grid-template-columns:1fr}.repo-head h3{font-size:13px}.service-list>div{grid-template-columns:35px 1fr 18px;padding:19px 0;gap:8px}.service-list h3{font-size:15px}.service-list p{font-size:11px;line-height:1.7}.contact{padding:78px 0}.contact h2{font-size:clamp(43px,11vw,56px)}.footer{align-items:flex-start;flex-direction:column;padding:25px 0}.footer p{order:0;width:auto;line-height:1.7}.footer>div{flex-wrap:wrap}}
 @media(max-width:360px){.wrap{width:calc(100% - 28px)}.hero h1{font-size:47px}.hero-art{height:270px}.code pre{font-size:8px}.actions .btn{width:100%}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Project case studies */
+.case-heading{margin:64px 0 24px;max-width:650px}
+.case-heading h3,.approach h3{font:700 clamp(27px,3vw,38px)/1.15 'Space Grotesk';letter-spacing:-1.2px;margin:8px 0}
+.case-heading h3 span,.approach h3 span{color:var(--accent)}
+.case-heading>p:last-child{font-size:13px;max-width:570px}
+.case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.case-card{display:flex;flex-direction:column;min-width:0;padding:25px;background:linear-gradient(145deg,#151f2d,#101722);border:1px solid var(--line);border-radius:12px}
+.case-top{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#8290a2;font-size:9px;letter-spacing:1.2px}
+.case-status{font-size:8px;font-weight:700;letter-spacing:.7px;padding:5px 8px;border-radius:20px}
+.case-status.live{color:#75dfaa;background:#173326}
+.case-status.progress{color:#ffc18f;background:#3a281c}
+.case-card h3{font:700 25px 'Space Grotesk';margin:21px 0 5px}
+.case-card h3 small{display:block;font:500 11px 'DM Sans';color:var(--accent);margin-top:3px}
+.case-summary{color:#d2d9e3;font-size:13px;line-height:1.8;margin:10px 0 18px}
+.case-block{padding:13px 0;border-top:1px solid var(--line)}
+.case-block b{font-size:11px;color:var(--accent)}
+.case-block p{font-size:11px;color:var(--muted);line-height:1.8;margin:5px 0 0}
+.case-tags{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}
+.case-tags span{font-size:9px;color:#c3ccda;border:1px solid #354254;border-radius:5px;padding:5px 8px}
+.case-link{font-size:11px;font-weight:700;color:var(--accent);margin-top:auto;padding-top:8px}
+.case-note{font-size:10px;color:#a3adbb;line-height:1.7;border-left:2px solid var(--accent);padding-left:10px;margin:10px 0 0}
+.approach{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;margin-top:72px;padding-top:36px;border-top:1px solid var(--line)}
+.approach-steps{display:grid;gap:0}
+.approach-steps article{display:grid;grid-template-columns:38px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+.approach-steps article>b{font-size:10px;color:var(--accent);padding-top:3px}
+.approach-steps h4{font:600 14px 'Space Grotesk';margin:0}
+.approach-steps p{font-size:11px;color:var(--muted);margin:4px 0 0;line-height:1.7}
+@media(max-width:760px){.case-grid{grid-template-columns:1fr}.approach{grid-template-columns:1fr;gap:15px;margin-top:52px}}
+@media(max-width:520px){.case-heading{margin-top:48px}.case-card{padding:19px}.case-card h3{font-size:23px}.case-summary{font-size:12px}}
