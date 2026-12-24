@@ -1,16 +1,1 @@
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-  });
-});
-
-document.getElementById("year").textContent = new Date().getFullYear();
+const menu=document.getElementById("menuToggle"),links=document.getElementById("navLinks"),theme=document.getElementById("themeToggle");const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();menu?.addEventListener("click",()=>{const open=links.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));});links?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{links.classList.remove("open");menu?.setAttribute("aria-expanded","false");}));theme?.addEventListener("click",()=>{const light=document.body.classList.toggle("light");theme.textContent=light?"☾":"☼";theme.setAttribute("aria-label",light?"Switch to dark theme":"Switch to light theme");});const reveal=document.querySelectorAll(".reveal");if("IntersectionObserver"in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target);}}),{threshold:.12});reveal.forEach(el=>io.observe(el));}else reveal.forEach(el=>el.classList.add("visible"));async function loadGitHub(){const status=document.getElementById("githubStatus"),list=document.getElementById("repoList");try{const [pr,rr]=await Promise.all([fetch("https://api.github.com/users/JeeoIndia"),fetch("https://api.github.com/users/JeeoIndia/repos?sort=updated&per_page=6&type=owner")]);if(!pr.ok||!rr.ok)throw Error("GitHub API unavailable");const p=await pr.json(),repos=await rr.json();document.getElementById("repoCount").textContent=p.public_repos??"—";document.getElementById("followerCount").textContent=p.followers??"—";document.getElementById("followingCount").textContent=p.following??"—";list.replaceChildren();repos.filter(r=>!r.fork).slice(0,4).forEach(r=>{const card=document.createElement("article");card.className="repo-item";const h=document.createElement("h4"),a=document.createElement("a");a.href=r.html_url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=r.name;h.append(a);const d=document.createElement("p");d.textContent=r.description||"Public repository by Vikrant.";const m=document.createElement("div");m.className="repo-meta";const lang=document.createElement("span");lang.textContent=r.language||"Code";const stars=document.createElement("span");stars.textContent="★ "+(r.stargazers_count??0);m.append(lang,stars);card.append(h,d,m);list.append(card);});if(!list.children.length)list.textContent="No public repositories available yet.";status.textContent="Updated from GitHub";}catch(e){status.textContent="Live data temporarily unavailable";const p=document.createElement("p");p.className="muted";p.textContent="GitHub data could not be loaded. Visit ";const a=document.createElement("a");a.href="https://github.com/JeeoIndia";a.textContent="github.com/JeeoIndia ↗";a.target="_blank";a.rel="noopener noreferrer";p.append(a);list.replaceChildren(p);}}loadGitHub();
