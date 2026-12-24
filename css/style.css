@@ -67,3 +67,43 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 
 /* Professional experience timeline */
 .experience-section{background:var(--bg)}.experience-track{display:grid;grid-template-columns:115px minmax(0,1fr);gap:24px;align-items:stretch}.experience-marker{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--accent);font:700 11px 'Space Grotesk';letter-spacing:1px}.experience-marker i{display:block;flex:1;width:1px;min-height:150px;background:linear-gradient(var(--accent),#526174)}.experience-card{padding:28px;background:linear-gradient(145deg,#151f2d,#101722);border:1px solid var(--line);border-radius:12px}.experience-card-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:9px;letter-spacing:1.2px;color:#8d9bad}.experience-duration{color:#74dca8}.experience-card h3{font:700 clamp(23px,3vw,32px)/1.2 'Space Grotesk';margin:20px 0 8px}.experience-card h3 span{color:var(--accent)}.experience-intro{font-size:13px;color:#d0d8e3;max-width:680px;line-height:1.8}.experience-columns{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}.experience-columns h4{font:600 13px 'Space Grotesk';margin:0 0 8px}.experience-columns ul{padding-left:18px;margin:0;color:var(--muted);font-size:11px;line-height:2}.experience-footnote{margin:22px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:10px;line-height:1.7;color:#8997a8}@media(max-width:600px){.experience-track{grid-template-columns:48px minmax(0,1fr);gap:12px}.experience-card{padding:19px}.experience-columns{grid-template-columns:1fr;gap:16px}.experience-card h3{font-size:22px}.experience-marker{font-size:9px}}
+
+
+/* Mobile UX refinement: compact navigation, resilient layouts and touch comfort */
+@media (max-width:760px){
+  html{scroll-padding-top:76px}
+  .header{backdrop-filter:blur(16px)}
+  .nav{position:relative}
+  .links.open{max-height:calc(100svh - 76px);overflow-y:auto;overscroll-behavior:contain}
+  .links a,.theme{min-height:44px}
+  .links a{display:flex;align-items:center}
+  .links .nav-cta{justify-content:center}
+  .hero-copy,.hero-art,.section,.contact,.footer{min-width:0}
+  .hero-art{overflow:visible}
+  .code pre{white-space:pre-wrap;overflow-wrap:anywhere}
+  .experience-card,.case-card,.project,.skills article,.repo-item{min-width:0}
+  .experience-columns li,.case-block p,.case-summary,.project p,.skills p{overflow-wrap:anywhere}
+  .actions .btn{min-height:48px}
+}
+@media(max-width:520px){
+  .links.open{padding-left:18px;padding-right:18px}
+  .hero{gap:4px}
+  .hero-art{margin-top:0}
+  .stats>div{min-width:0}
+  .project,.case-card{border-radius:10px}
+  .project-body .tags{gap:6px}
+  .email{overflow-wrap:anywhere}
+  .footer>div a{min-height:40px;display:inline-flex;align-items:center}
+}
+@media(max-width:360px){
+  .hero h1{font-size:clamp(42px,13vw,47px)}
+  .code{width:94%}
+  .code pre{font-size:7.5px;padding:12px}
+  .code-head,.code-foot{padding:9px 10px}
+  .experience-track{grid-template-columns:40px minmax(0,1fr)}
+  .experience-card{padding:15px}
+  .case-top{align-items:flex-start;flex-direction:column}
+}
+@media(hover:none){
+  .repo-item:hover,.service-list>div:hover,.btn:hover{transform:none}
+}

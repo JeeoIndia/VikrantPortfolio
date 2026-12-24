@@ -8,22 +8,32 @@
 
   if (year) year.textContent = new Date().getFullYear();
 
-  function closeMenu() {
+  function closeMenu({ restoreFocus = false } = {}) {
     nav?.classList.remove("open");
     menu?.setAttribute("aria-expanded", "false");
+    if (menu) {
+      menu.textContent = "☰";
+      menu.setAttribute("aria-label", "Open navigation menu");
+      if (restoreFocus) menu.focus();
+    }
   }
   menu?.addEventListener("click", () => {
     const expanded = menu.getAttribute("aria-expanded") !== "true";
     menu.setAttribute("aria-expanded", String(expanded));
+    menu.textContent = expanded ? "×" : "☰";
+    menu.setAttribute("aria-label", expanded ? "Close navigation menu" : "Open navigation menu");
     nav?.classList.toggle("open", expanded);
   });
   nav?.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
   document.addEventListener("keydown", event => {
-    if (event.key === "Escape") closeMenu();
+    if (event.key === "Escape" && nav?.classList.contains("open")) closeMenu({ restoreFocus: true });
   });
   document.addEventListener("click", event => {
     if (nav?.classList.contains("open") && !nav.contains(event.target) && !menu?.contains(event.target)) closeMenu();
   });
+  window.addEventListener("resize", () => {
+    if (window.matchMedia("(min-width: 761px)").matches) closeMenu();
+  }, { passive: true });
 
   let savedTheme = null;
   try { savedTheme = localStorage.getItem("vikrant-portfolio-theme"); } catch (_) {}
