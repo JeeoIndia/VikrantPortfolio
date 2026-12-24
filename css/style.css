@@ -107,3 +107,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 @media(hover:none){
   .repo-item:hover,.service-list>div:hover,.btn:hover{transform:none}
 }
+
+/* Freelance availability and project enquiry */
+.hire-panel{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(230px,.75fr);gap:38px;align-items:center;padding:clamp(24px,4vw,42px);border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,#172333,#101722)}
+.availability{display:inline-flex;align-items:center;gap:9px;color:#8ee2b4;font-size:9px;font-weight:700;letter-spacing:1.2px}
+.availability i{width:8px;height:8px;border-radius:50%;background:#63d99c;box-shadow:0 0 12px #63d99c}
+.hire-copy h2{font:700 clamp(29px,3.6vw,44px)/1.12 'Space Grotesk';letter-spacing:-1.5px;margin:17px 0}
+.hire-copy h2 span{color:var(--accent)}
+.hire-copy>p{font-size:13px;max-width:660px;line-height:1.85}
+.hire-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.hire-tags span{padding:6px 10px;border:1px solid #3a4a5e;border-radius:5px;color:#c6d0dd;font-size:10px}
+.hire-action{padding:22px;border-left:1px solid var(--line)}
+.hire-action>p{margin:0 0 12px;font:600 15px 'Space Grotesk'}
+.hire-action .btn{width:100%;text-align:center}
+.hire-whatsapp{display:block;margin-top:15px;color:var(--muted);font-size:10px;text-align:center}
+.hire-whatsapp:hover{color:var(--accent)}
+@media(max-width:760px){.hire-panel{grid-template-columns:1fr;gap:20px}.hire-action{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.hire-copy h2{font-size:clamp(29px,7vw,39px)}}
+@media(max-width:520px){.hire-panel{padding:20px}.hire-tags{gap:6px}.hire-tags span{font-size:9px}}
